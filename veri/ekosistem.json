@@ -1,41 +1,41 @@
 {
- "guncelleme": "2026-11-27",
+ "guncelleme": "2026-11-29",
  "yeni": [
-  {
-   "ad": "heydamir/unslop",
-   "link": "https://github.com/heydamir/unslop",
-   "yildiz": 22301,
-   "not": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface"
-  },
   {
    "ad": "patch-gg/pixelfx",
    "link": "https://github.com/patch-gg/pixelfx",
-   "yildiz": 9527,
+   "yildiz": 9791,
    "not": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own."
   },
   {
    "ad": "mromidev/claude-animated-shorts",
    "link": "https://github.com/mromidev/claude-animated-shorts",
-   "yildiz": 5117,
+   "yildiz": 5443,
    "not": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion"
   },
   {
    "ad": "elvarofficial/teardown",
    "link": "https://github.com/elvarofficial/teardown",
-   "yildiz": 4284,
+   "yildiz": 4384,
    "not": "A Claude Code skill that turns any machine into a 3D simulator you can take apart"
   },
   {
-   "ad": "NiazMorshed2007/reanimate",
-   "link": "https://github.com/NiazMorshed2007/reanimate",
-   "yildiz": 2645,
-   "not": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same."
+   "ad": "artemnovitckii/claude-animation-skills",
+   "link": "https://github.com/artemnovitckii/claude-animation-skills",
+   "yildiz": 1455,
+   "not": "Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon explainer, Kurzgesa"
   },
   {
-   "ad": "XiaoyeCodes/code-animation-prompts",
-   "link": "https://github.com/XiaoyeCodes/code-animation-prompts",
-   "yildiz": 1564,
-   "not": "341 种代码动画风格提示词、196 张参考静帧与离线挑选器，封装为 Claude Code / Codex Skill，支持一键导入与 HTML 视频渲染。"
+   "ad": "kubai087/kubai-icons",
+   "link": "https://github.com/kubai087/kubai-icons",
+   "yildiz": 1450,
+   "not": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 2,600+ open-sou"
+  },
+  {
+   "ad": "JDhruv14/line-art-animation",
+   "link": "https://github.com/JDhruv14/line-art-animation",
+   "yildiz": 1407,
+   "not": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle."
   }
  ]
 }
