@@ -1,41 +1,41 @@
 {
- "guncelleme": "2026-11-29",
+ "guncelleme": "2026-12-05",
  "yeni": [
-  {
-   "ad": "patch-gg/pixelfx",
-   "link": "https://github.com/patch-gg/pixelfx",
-   "yildiz": 9791,
-   "not": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own."
-  },
-  {
-   "ad": "mromidev/claude-animated-shorts",
-   "link": "https://github.com/mromidev/claude-animated-shorts",
-   "yildiz": 5443,
-   "not": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion"
-  },
-  {
-   "ad": "elvarofficial/teardown",
-   "link": "https://github.com/elvarofficial/teardown",
-   "yildiz": 4384,
-   "not": "A Claude Code skill that turns any machine into a 3D simulator you can take apart"
-  },
-  {
-   "ad": "artemnovitckii/claude-animation-skills",
-   "link": "https://github.com/artemnovitckii/claude-animation-skills",
-   "yildiz": 1455,
-   "not": "Eleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon explainer, Kurzgesa"
-  },
-  {
-   "ad": "kubai087/kubai-icons",
-   "link": "https://github.com/kubai087/kubai-icons",
-   "yildiz": 1450,
-   "not": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 2,600+ open-sou"
-  },
   {
    "ad": "JDhruv14/line-art-animation",
    "link": "https://github.com/JDhruv14/line-art-animation",
-   "yildiz": 1407,
+   "yildiz": 1533,
    "not": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle."
+  },
+  {
+   "ad": "danielwh2/sprite-stacking",
+   "link": "https://github.com/danielwh2/sprite-stacking",
+   "yildiz": 1463,
+   "not": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi."
+  },
+  {
+   "ad": "alexeyw/lot-map",
+   "link": "https://github.com/alexeyw/lot-map",
+   "yildiz": 1253,
+   "not": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents"
+  },
+  {
+   "ad": "sybil-solutions/skill-distill",
+   "link": "https://github.com/sybil-solutions/skill-distill",
+   "yildiz": 1186,
+   "not": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task"
+  },
+  {
+   "ad": "dotslashsimran/simcraft",
+   "link": "https://github.com/dotslashsimran/simcraft",
+   "yildiz": 637,
+   "not": "my claude skills for everyday work"
+  },
+  {
+   "ad": "threerocks/article2media",
+   "link": "https://github.com/threerocks/article2media",
+   "yildiz": 618,
+   "not": "把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code / Codex Skill。21 套主题，自动验收，零 npm 依赖。"
   }
  ]
 }
