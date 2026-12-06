@@ -5,6 +5,83 @@
    "ogeler": [
     {
      "alan": "otomotiv",
+     "baslik": "Almanya'nın Elektromobilite Teşvik Yönergesi on iki yıl sonra sona erdi",
+     "ozet": "Federal Ulaştırma Bakanlığı'nın (BMV) 2015-2026 arasında filo işletmecileri, belediyeler ve şirketler için araç, şarj altyapısı, konsept ve ArGe projelerini destekleyen Elektromobilite Teşvik Yönergesi sona erdi; kapanış etkinliği aralık başında yapıldı. Program NOW GmbH tarafından yönlendirildi ve Projektträger Jülich tarafından yürütüldü. Electrive ayrıca sosyal ve sağlık hizmetleri filoları için yeni bir teşvik çağrısı yapıldığını aktarıyor.",
+     "kaynak": "electrive.net · 4 Aralık 2026",
+     "url": "https://www.electrive.net/2026/12/04/foerderrichtlinie-elektromobilitaet-nach-zwoelf-jahren-beendet/",
+     "not": "Ticari araç satarken filo müşterilerine bu programın bittiğini, güncel teşvikleri KfW ve BAFA sayfalarından kontrol etmelerini söyleyin.",
+     "ig": "Almanya'nın 2015-2026 Elektromobilite Teşvik Yönergesi sona erdi; filo ve şarj teşviklerinde yeni program çağrısı var.",
+     "igNot": "Filo müşterilerine teşvikin bittiğini söyleyin.",
+     "gorselAra": "electric vehicle charging station",
+     "foto": "kaynak-bilimteknik",
+     "gorsel": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Car2Go_Charging_Station_Stuttgart_2013_01.jpg/960px-Car2Go_Charging_Station_Stuttgart_2013_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "yazar": "Julian Herzog ( Website )",
+      "lisans": "CC BY 4.0",
+      "sayfa": "https://commons.wikimedia.org/wiki/File:Car2Go_Charging_Station_Stuttgart_2013_01.jpg"
+     },
+     "en": {
+      "baslik": "Germany’s electromobility funding guideline ends after twelve years",
+      "ozet": "The Federal Ministry of Transport’s (BMV) Electromobility Funding Guideline, which from 2015 to 2026 supported vehicles, charging infrastructure, and concept and R&D projects for fleet operators, municipalities and companies, has ended; the closing event took place in early December. The program was steered by NOW GmbH and run by Projektträger Jülich. Electrive also reports a new funding call for social and healthcare service fleets."
+     },
+     "de": {
+      "baslik": "Deutschlands Förderrichtlinie Elektromobilität nach zwölf Jahren ausgelaufen",
+      "ozet": "Die Förderrichtlinie Elektromobilität des Bundesverkehrsministeriums (BMV), die von 2015 bis 2026 Fahrzeuge, Ladeinfrastruktur sowie Konzept- und Forschungsprojekte für Flottenbetreiber, Kommunen und Unternehmen unterstützte, ist ausgelaufen; die Abschlussveranstaltung fand Anfang Dezember statt. Das Programm wurde von der NOW GmbH gesteuert und vom Projektträger Jülich umgesetzt. Electrive berichtet zudem über einen neuen Förderaufruf für Flotten sozialer Dienste und des Gesundheitswesens."
+     },
+     "tarih": "2026-12-06"
+    },
+    {
+     "alan": "otomotiv",
+     "baslik": "MG, 2027'den itibaren Çin'de yalnızca yeni enerjili araç üretecek",
+     "ozet": "SAIC Motor'a bağlı MG, Guangzhou Auto Show 2026'da 2027'den itibaren Çin anakarası için saf içten yanmalı araç üretimini bırakıp tamamen NEV'lere (batarya elektrikli, plug-in hibrit, yakıt hücreli) yöneleceğini açıkladı. Karar yalnızca Çin pazarını kapsıyor; diğer pazarlar şimdilik etkilenmiyor. Marka mevcut içten yanmalı müşterilerine bakım ve yedek parça hizmetini sürdürecek.",
+     "kaynak": "electrive.net · 4 Aralık 2026",
+     "url": "https://www.electrive.net/2026/12/04/mg-beendet-verbrenner-produktion-fuer-den-chinesischen-markt/",
+     "ig": "MG, Guangzhou Auto Show'da 2027'den itibaren Çin'de saf içten yanmalı araç üretimini bırakacağını açıkladı; diğer pazarlar etkilenmiyor.",
+     "gorselAra": "MG Motor",
+     "foto": "bolum-eticaret",
+     "gorsel": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/MG%2C_GIMS_24%2C_Le_Grand-Saconnex_%28GIMS0104-2%29.jpg/960px-MG%2C_GIMS_24%2C_Le_Grand-Saconnex_%28GIMS0104-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "yazar": "Matti Blume",
+      "lisans": "CC BY-SA 4.0",
+      "sayfa": "https://commons.wikimedia.org/wiki/File:MG,_GIMS_24,_Le_Grand-Saconnex_(GIMS0104-2).jpg"
+     },
+     "en": {
+      "baslik": "MG to build only new-energy vehicles in China from 2027",
+      "ozet": "MG, part of SAIC Motor, announced at the Guangzhou Auto Show 2026 that from 2027 it will stop producing pure combustion-engine vehicles for mainland China and move fully to NEVs (battery electric, plug-in hybrid, fuel cell). The decision covers only the Chinese market; other markets are not affected for now. The brand will continue to offer maintenance and spare parts for existing combustion-engine customers."
+     },
+     "de": {
+      "baslik": "MG baut ab 2027 in China nur noch Fahrzeuge mit neuen Energien",
+      "ozet": "MG, eine Marke von SAIC Motor, kündigte auf der Guangzhou Auto Show 2026 an, ab 2027 für das chinesische Festland keine reinen Verbrennerfahrzeuge mehr zu produzieren und vollständig auf NEV (batterieelektrisch, Plug-in-Hybrid, Brennstoffzelle) umzusteigen. Die Entscheidung betrifft nur den chinesischen Markt; andere Märkte sind vorerst nicht betroffen. Bestandskunden mit Verbrennern erhalten weiterhin Wartung und Ersatzteile."
+     },
+     "tarih": "2026-12-06"
+    },
+    {
+     "alan": "otomotiv",
+     "baslik": "ElectroFleet, Osnabrück'te herkese açık kamyon şarj parkı açtı",
+     "ozet": "2021'de Osnabrück'te kurulan ElectroFleet, kendi sanal enerji santralinden güneş ve rüzgâr elektriği sağlıyor ve şimdi lojistik için \"On Demand\" kamyon şarj parkları kurmayı hedefliyor. İlk şarj parkı Osnabrück'te şebekeye bağlandı ve kamuya açık. Şirket, IAA Transportation'da tanıttığı genişletilmiş modelle parkları kendisi finanse edip kuracak ve işletecek.",
+     "kaynak": "electrive.net · 5 Aralık 2026",
+     "url": "https://www.electrive.net/2026/12/05/electrofleet-eroeffnet-lkw-ladepark-in-osnabrueck/",
+     "ig": "ElectroFleet, Osnabrück'te herkese açık ilk kamyon şarj parkını şebekeye bağladı.",
+     "gorselAra": "Osnabrueck",
+     "foto": "kaynak-bilimteknik",
+     "gorsel": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Schlossgarten_Osnabr%C3%BCck_mit_Springbrunnen_und_Blumen%2C_Universit%C3%A4t_Osnabr%C3%BCck_UOS%2C_Schloss%2C_Schlosspark%2C_2015_Sommer%2C_Foto_Clemens_Ratte-Polle.jpg/960px-Schlossgarten_Osnabr%C3%BCck_mit_Springbrunnen_und_Blumen%2C_Universit%C3%A4t_Osnabr%C3%BCck_UOS%2C_Schloss%2C_Schlosspark%2C_2015_Sommer%2C_Foto_Clemens_Ratte-Polle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "yazar": "Clemens Ratte-Polle",
+      "lisans": "CC BY-SA 4.0",
+      "sayfa": "https://commons.wikimedia.org/wiki/File:Schlossgarten_Osnabr%C3%BCck_mit_Springbrunnen_und_Blumen,_Universit%C3%A4t_Osnabr%C3%BCck_UOS,_Schloss,_Schlosspark,_2015_Sommer,_Foto_Clemens_Ratte-Polle.jpg"
+     },
+     "en": {
+      "baslik": "ElectroFleet opens public truck charging park in Osnabrück",
+      "ozet": "Founded in Osnabrück in 2021, ElectroFleet draws solar and wind power from its own virtual power plant and now aims to build “On Demand” truck charging parks for logistics. Its first charging park is connected to the grid in Osnabrück and open to the public. Using the expanded model it presented at IAA Transportation, the company will finance, build and operate the parks itself."
+     },
+     "de": {
+      "baslik": "ElectroFleet eröffnet öffentlichen Lkw-Ladepark in Osnabrück",
+      "ozet": "ElectroFleet wurde 2021 in Osnabrück gegründet, bezieht Solar- und Windstrom aus einem eigenen virtuellen Kraftwerk und will nun „On Demand“-Lkw-Ladeparks für die Logistik errichten. Der erste Ladepark in Osnabrück ist ans Netz angeschlossen und öffentlich zugänglich. Mit dem erweiterten Modell, das das Unternehmen auf der IAA Transportation vorstellte, will es die Parks selbst finanzieren, errichten und betreiben."
+     },
+     "tarih": "2026-12-06"
+    },
+    {
+     "alan": "otomotiv",
      "baslik": "Maliye Bakanlığı'nda fikir: elektrikli araçlar 2030 sonrası motorlu taşıt vergisi ödesin",
      "ozet": "Bild'e dayanan electrive haberine göre SPD'li Klingbeil'in Maliye Bakanlığı, elektrikli araçların motorlu taşıt vergisi muafiyetini 2030'dan sonra bitirmeyi ve 1 Ocak 2031'den itibaren vergiyi alan, ağırlık ve güce göre hesaplamayı değerlendiriyor. Mevcut yasaya göre 2030 sonuna kadar tescil edilen elektrikliler en çok 10 yıl, en geç 2035'e kadar muaf. Bakanlık bekleyen bir karar olmadığını söylüyor. İthalatçılar birliği VDIK fikre karşı uyarıyor; konu alıcıları ve galerileri ilgilendiriyor.",
      "kaynak": "electrive · 4 Aralık 2026",
@@ -154,6 +231,22 @@
      "baslik": "Welche Wohnmobile ihr mit eurem Führerschein fahren dürft & wann Strafen drohen #adac #shorts",
      "id": "7eJRNdiPOlI",
      "neden": "Hangi ehliyetle hangi karavanın sürülebileceğini ve ne zaman ceza riski olduğunu konu alıyor."
+    },
+    {
+     "alan": "otomotiv",
+     "tarih": "2026-12-06",
+     "kanal": "ADAC",
+     "baslik": "Mercedes-Benz VLE 300 im ADAC Fahrbericht: Was bietet der neue elektrische Van?",
+     "id": "ZlukIuU8HS8",
+     "neden": "ADAC'ın yeni elektrikli Mercedes VLE 300 sürüş izlenimi; elektrikli van müşterileri için referans."
+    },
+    {
+     "alan": "otomotiv",
+     "tarih": "2026-12-06",
+     "kanal": "AUTO BILD",
+     "baslik": "72.000€ für \"nur\" einen GOLF?!? | Testtelegramm",
+     "id": "r0dIPVVzt34",
+     "neden": "Başlığa göre 72.000 euroluk bir Golf'ün kısa testi; fiyat algısı için bakılabilir."
     }
    ]
   },
