@@ -1,40 +1,40 @@
 {
- "guncelleme": "2026-12-07",
+ "guncelleme": "2026-12-08",
  "yeni": [
   {
    "ad": "danielwh2/sprite-stacking",
    "link": "https://github.com/danielwh2/sprite-stacking",
-   "yildiz": 1639,
+   "yildiz": 1827,
    "not": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi."
   },
   {
    "ad": "JDhruv14/line-art-animation",
    "link": "https://github.com/JDhruv14/line-art-animation",
-   "yildiz": 1553,
+   "yildiz": 1563,
    "not": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle."
   },
   {
    "ad": "sybil-solutions/skill-distill",
    "link": "https://github.com/sybil-solutions/skill-distill",
-   "yildiz": 1323,
+   "yildiz": 1362,
    "not": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task"
   },
   {
    "ad": "alexeyw/lot-map",
    "link": "https://github.com/alexeyw/lot-map",
-   "yildiz": 1268,
+   "yildiz": 1276,
    "not": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents"
   },
   {
    "ad": "scrolltide/ai-studio-skill",
    "link": "https://github.com/scrolltide/ai-studio-skill",
-   "yildiz": 722,
+   "yildiz": 761,
    "not": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of "
   },
   {
    "ad": "threerocks/article2media",
    "link": "https://github.com/threerocks/article2media",
-   "yildiz": 646,
+   "yildiz": 652,
    "not": "把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code / Codex Skill。21 套主题，自动验收，零 npm 依赖。"
   }
  ]
