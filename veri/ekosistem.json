@@ -1,41 +1,41 @@
 {
- "guncelleme": "2026-12-08",
+ "guncelleme": "2026-12-09",
  "yeni": [
   {
    "ad": "danielwh2/sprite-stacking",
    "link": "https://github.com/danielwh2/sprite-stacking",
-   "yildiz": 1827,
+   "yildiz": 2051,
    "not": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi."
   },
   {
    "ad": "JDhruv14/line-art-animation",
    "link": "https://github.com/JDhruv14/line-art-animation",
-   "yildiz": 1563,
+   "yildiz": 1577,
    "not": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle."
   },
   {
    "ad": "sybil-solutions/skill-distill",
    "link": "https://github.com/sybil-solutions/skill-distill",
-   "yildiz": 1362,
+   "yildiz": 1400,
    "not": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task"
   },
   {
    "ad": "alexeyw/lot-map",
    "link": "https://github.com/alexeyw/lot-map",
-   "yildiz": 1276,
+   "yildiz": 1279,
    "not": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents"
   },
   {
    "ad": "scrolltide/ai-studio-skill",
    "link": "https://github.com/scrolltide/ai-studio-skill",
-   "yildiz": 761,
+   "yildiz": 782,
    "not": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of "
   },
   {
-   "ad": "threerocks/article2media",
-   "link": "https://github.com/threerocks/article2media",
-   "yildiz": 652,
-   "not": "把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code / Codex Skill。21 套主题，自动验收，零 npm 依赖。"
+   "ad": "fahniazz/claude-shorts-skills",
+   "link": "https://github.com/fahniazz/claude-shorts-skills",
+   "yildiz": 626,
+   "not": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen capti"
   }
  ]
 }
