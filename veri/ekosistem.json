@@ -1,41 +1,41 @@
 {
- "guncelleme": "2026-12-09",
+ "guncelleme": "2026-12-10",
  "yeni": [
   {
    "ad": "danielwh2/sprite-stacking",
    "link": "https://github.com/danielwh2/sprite-stacking",
-   "yildiz": 2051,
+   "yildiz": 2157,
    "not": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi."
   },
   {
    "ad": "JDhruv14/line-art-animation",
    "link": "https://github.com/JDhruv14/line-art-animation",
-   "yildiz": 1577,
+   "yildiz": 1615,
    "not": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle."
   },
   {
    "ad": "sybil-solutions/skill-distill",
    "link": "https://github.com/sybil-solutions/skill-distill",
-   "yildiz": 1400,
+   "yildiz": 1415,
    "not": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task"
-  },
-  {
-   "ad": "alexeyw/lot-map",
-   "link": "https://github.com/alexeyw/lot-map",
-   "yildiz": 1279,
-   "not": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents"
   },
   {
    "ad": "scrolltide/ai-studio-skill",
    "link": "https://github.com/scrolltide/ai-studio-skill",
-   "yildiz": 782,
+   "yildiz": 1043,
    "not": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of "
   },
   {
    "ad": "fahniazz/claude-shorts-skills",
    "link": "https://github.com/fahniazz/claude-shorts-skills",
-   "yildiz": 626,
+   "yildiz": 636,
    "not": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen capti"
+  },
+  {
+   "ad": "sidharthrajaram/walle",
+   "link": "https://github.com/sidharthrajaram/walle",
+   "yildiz": 585,
+   "not": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension."
   }
  ]
 }
