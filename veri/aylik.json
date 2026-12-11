@@ -5,6 +5,133 @@
       "ogeler": [
         {
           "alan": "otomotiv",
+          "baslik": "AB ülkeleri 'Verbrenner-Aus' esnetmesinde yine uzlaşamadı; yeni deneme 16 Aralık'ta",
+          "ozet": "AB üye ülkeleri 9 Aralık 2026'da yeni otomobil ve hafif ticari araçlar için 2035 CO2 kurallarının gevşetilmesine ilişkin ortak tutumda yine anlaşamadı. electrive'e göre İrlanda dönem başkanlığı 16 Aralık'ta yeni bir uzlaşı denemesi yapacak; Avrupa Parlamentosu da tutumunu 15 Aralık'ta oylayacak. Mevcut yasa 2035'ten itibaren yeni araçların ortalama CO2 emisyonunun 2021 referansına göre yüzde 100 azalmasını, yani fiilen CO2 salan yeni içten yanmalıların satışının bitmesini öngörüyor; Komisyon Aralık 2025'teki 'Otomobil Paketi'nde esneklik önermişti. Konsey tutumu için en az 15 ülke ve AB nüfusunun yüzde 65'i gerekiyor.",
+          "kaynak": "electrive · 10 Aralık 2026",
+          "url": "https://www.electrive.net/2026/12/10/entscheidung-verbrenner-aus-vertagt/",
+          "not": "Müşteriye içten yanmalı aracın 2035 sonrasını anlatırken kuralın henüz değişmediğini net söyle.",
+          "ig": "AB ülkeleri 2035 içten yanmalı yasağının esnetilmesinde uzlaşamadı; Parlamento 15, Konsey 16 Aralık'ta yeniden karar arayacak.",
+          "igNot": "2035 kuralı henüz değişmedi; müşteriye net anlat.",
+          "gorselAra": "Volkswagen Wolfsburg factory",
+          "foto": "kaynak-kurzgesagt",
+          "gorsel": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg/960px-Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "yazar": "Dietmar Rabich",
+            "lisans": "CC BY-SA 4.0",
+            "sayfa": "https://commons.wikimedia.org/wiki/File:Wolfsburg,_Volkswagenwerk_--_2009_--_0822.jpg"
+          },
+          "en": {
+            "baslik": "EU countries fail again to agree on relaxing the 'Verbrenner-Aus'; new attempt on 16 December",
+            "ozet": "EU member states again failed on 9 December 2026 to agree a common position on loosening the 2035 CO2 rules for new cars and light commercial vehicles. According to electrive, the Irish Presidency will make a new attempt at agreement on 16 December, and the European Parliament will vote on its position on 15 December. Current law requires a 100 percent reduction in average CO2 emissions from new vehicles by 2035 compared with 2021, effectively ending sales of new combustion-engine cars; the Commission proposed flexibility in its December 2025 'Automotive Package'. A Council position requires at least 15 countries representing 65 percent of the EU population."
+          },
+          "de": {
+            "baslik": "EU-Staaten einigen sich erneut nicht bei Lockerung des Verbrenner-Aus; neuer Anlauf am 16. Dezember",
+            "ozet": "Die EU-Mitgliedstaaten konnten sich am 9. Dezember 2026 erneut nicht auf eine gemeinsame Position zur Lockerung der CO2-Vorgaben für neue Pkw und leichte Nutzfahrzeuge ab 2035 einigen. Laut electrive unternimmt die irische Ratspräsidentschaft am 16. Dezember einen neuen Einigungsversuch; das Europäische Parlament stimmt am 15. Dezember über seine Position ab. Das geltende Recht sieht vor, dass die durchschnittlichen CO2-Emissionen neuer Fahrzeuge ab 2035 gegenüber dem Referenzjahr 2021 um 100 Prozent sinken müssen, was faktisch das Ende des Verkaufs neuer Verbrenner bedeutet. Die Kommission hatte im Dezember 2025 im „Automobilpaket“ Flexibilität vorgeschlagen. Für eine Ratsposition sind mindestens 15 Staaten nötig, die zusammen 65 Prozent der EU-Bevölkerung repräsentieren."
+          },
+          "tarih": "2026-12-11"
+        },
+        {
+          "alan": "otomotiv",
+          "baslik": "Elli, VW, Skoda ve Cupra elektriklileri için çift yönlü şarj (V2G) teklifini başlattı",
+          "ozet": "Volkswagen'in enerji şirketi Elli, VW, VW Ticari Araçlar, Cupra ve Skoda müşterilerine aracın bataryasından şebekeye elektrik vererek gelir elde etmeyi sağlayan V2G teklifini Almanya'da başlattı. electrive'e göre 'Elli BiDi Charger' DC duvar kutusu KDV ve kargo dahil 1.995 euro, kurulum hariç; 11 kW'a kadar şarj ve deşarj sağlıyor, 720 euroya kadar bonus var. Katılım için çift yönlü şarjı açılmış MEB tabanlı bir araç, şebeke işletmecisi onayı ve en az sekiz hafta süren uyumlu akıllı sayaç kurulumu gerekiyor.",
+          "kaynak": "electrive · 10 Aralık 2026",
+          "url": "https://www.electrive.net/2026/12/10/elli-startet-v2g-angebot-fuer-vw-skoda-und-cupra/",
+          "not": "İkinci el MEB tabanlı ID modellerinin ilanında V2G uygunluğunu teyit edip belirt.",
+          "ig": "Elli, VW grubu MEB elektriklileri için V2G'yi başlattı: 11 kW çift yönlü duvar kutusu 1.995 euro, 720 euroya kadar bonus var.",
+          "igNot": "İkinci el ID ilanlarında V2G uygunluğunu belirt.",
+          "gorselAra": "Volkswagen ID.4",
+          "foto": "hinton",
+          "gorsel": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Volkswagen_ID.5_GTX_1X7A0318.jpg/960px-Volkswagen_ID.5_GTX_1X7A0318.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "yazar": "Alexander Migl",
+            "lisans": "CC BY-SA 4.0",
+            "sayfa": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.5_GTX_1X7A0318.jpg"
+          },
+          "en": {
+            "baslik": "Elli launches bidirectional charging (V2G) offer for VW, Skoda and Cupra EVs",
+            "ozet": "Volkswagen's energy company Elli has launched in Germany a V2G offer that lets customers of VW, Volkswagen Commercial Vehicles, Cupra and Skoda earn money by feeding electricity from the vehicle battery back into the grid. According to electrive, the 'Elli BiDi Charger' DC wallbox costs 1,995 euros including VAT and delivery, excluding installation; it charges and discharges at up to 11 kW, and bonuses of up to 720 euros are available. Participation requires a bidirectional-capable vehicle based on the MEB platform, approval from the grid operator and a compatible smart meter installation lasting at least eight weeks."
+          },
+          "de": {
+            "baslik": "Elli startet bidirektionales Laden (V2G) für E-Autos von VW, Skoda und Cupra",
+            "ozet": "Das Energieunternehmen Elli, eine Tochter von Volkswagen, hat in Deutschland ein V2G-Angebot gestartet, mit dem Kunden von VW, Volkswagen Nutzfahrzeugen, Cupra und Skoda Geld verdienen können, indem sie Strom aus der Fahrzeugbatterie ins Netz zurückspeisen. Laut electrive kostet die DC-Wallbox „Elli BiDi Charger“ 1.995 Euro inklusive Mehrwertsteuer und Versand; die Installation ist nicht enthalten. Sie lädt und entlädt mit bis zu 11 kW, Boni von bis zu 720 Euro sind möglich. Voraussetzung ist ein bidirektional ladefähiges Fahrzeug auf MEB-Basis, die Zustimmung des Netzbetreibers und der Einbau eines kompatiblen intelligenten Zählers, der mindestens acht Wochen dauern kann."
+          },
+          "tarih": "2026-12-11"
+        },
+        {
+          "alan": "otomotiv",
+          "baslik": "Federal hükümet otonom sürüşte ticari kullanım için yeni aşama planlıyor",
+          "ozet": "Federal Ulaştırma Bakanlığı 9 Aralık 2026'da kabineye Otonom Sürüş Yasası'nın değerlendirme raporunu sundu ve reform için ana hatlar belgesi hazırladı. electrive'e göre yeni bir işletme aşamasıyla otonom araçlar, tamamen sürücüsüz işletmenin teknik şartları sağlanmadan da ticari olarak kullanılabilecek. Rapora göre pilot projeler ve izin süreçlerinde asıl tıkanıklık deneme işletmesinden düzenli ticari işletmeye geçişte yaşanıyor. Bakan Steffen Bilger ve Federal Motorlu Taşıtlar Dairesi (KBA) planları tanıttı; bu henüz yasa tasarısı değil.",
+          "kaynak": "electrive · 10 Aralık 2026",
+          "url": "https://www.electrive.net/2026/12/10/bund-will-autonomes-fahren-erleichter/",
+          "ig": "Ulaştırma Bakanlığı, otonom araçların tam sürücüsüz şartlar sağlanmadan da ticari çalışabileceği yeni bir aşama planlıyor; henüz tasarı değil.",
+          "gorselAra": "",
+          "foto": "lansman",
+          "en": {
+            "baslik": "Federal government plans new stage for commercial use of autonomous driving",
+            "ozet": "On 9 December 2026, the Federal Ministry of Transport presented the cabinet with an evaluation report on the Autonomous Driving Act and an outline document for reform. According to electrive, a new operating stage would allow autonomous vehicles to be used commercially even before the technical requirements for fully driverless operation are met. The report says the real bottleneck in pilot projects and approval processes is the transition from trial operation to regular commercial operation. Minister Steffen Bilger and the Federal Motor Transport Authority (KBA) presented the plans; this is not yet a draft law."
+          },
+          "de": {
+            "baslik": "Bund plant neue Stufe für den gewerblichen Einsatz autonomen Fahrens",
+            "ozet": "Das Bundesverkehrsministerium hat am 9. Dezember 2026 dem Kabinett einen Evaluierungsbericht zum Gesetz zum autonomen Fahren und ein Eckpunktepapier für eine Reform vorgelegt. Laut electrive sollen autonome Fahrzeuge mit einer neuen Betriebsphase auch dann gewerblich eingesetzt werden können, bevor die technischen Voraussetzungen für völlig fahrerlosen Betrieb erfüllt sind. Im Bericht heißt es, der eigentliche Engpass bei Pilotprojekten und Genehmigungsverfahren liege im Übergang vom Erprobungsbetrieb zum regulären gewerblichen Betrieb. Verkehrsminister Steffen Bilger und das Kraftfahrt-Bundesamt (KBA) stellten die Pläne vor; ein Gesetzentwurf liegt noch nicht vor."
+          },
+          "tarih": "2026-12-11"
+        },
+        {
+          "alan": "emlak",
+          "baslik": "CBRE-Empirica: Almanya'da 508 bin boş konut, oran yüzde 2,1",
+          "ozet": "CBRE ve Empirica'nın 2025 sonunu inceleyen Boş Konut Endeksi 2026'ya göre Almanya'da piyasaya hemen ya da orta vadede sunulabilecek boş konut sayısı yaklaşık 508 bin, oran yüzde 2,1. Haufe'ye göre boş konut 2024'te 45 bin azalarak endeksin 24 yıllık tarihindeki en büyük düşüşü yaşamıştı; son yıldaki azalma 14 bine indi. Frankfurt (Oder), Schwerin ve Chemnitz 2020'den bu yana boş konut oranını 2,4-3,2 puan düşürerek toparlanan pazarlar arasında; Suhl, Bremerhaven ve Jena'da oran arttı.",
+          "kaynak": "Haufe Immobilien · 10 Aralık 2026",
+          "url": "https://www.haufe.de/immobilien/entwicklung-vermarktung/marktanalysen/cbre-empirica-leerstandsindex_84324_612148.html",
+          "not": "Doğu Almanya ilanlarında bölgenin boş konut oranındaki düşüşü veriyle göster; yatırımcı için güçlü argüman.",
+          "ig": "Almanya'da kiralanabilir boş konut 508 bin, oran yüzde 2,1. Boş konuttaki azalma 2024'te 45 bindi, son yılda 14 bine indi.",
+          "igNot": "İlanlarda bölgenin boş konut eğilimini veriyle göster.",
+          "gorselAra": "Chemnitz apartment buildings",
+          "foto": "pm",
+          "gorsel": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Arnold_B%C3%B6cklin_-_Campagna_Landscape_-_WGA3026.jpg/960px-Arnold_B%C3%B6cklin_-_Campagna_Landscape_-_WGA3026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "yazar": "Arnold Böcklin",
+            "lisans": "Public domain",
+            "sayfa": "https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Campagna_Landscape_-_WGA3026.jpg"
+          },
+          "en": {
+            "baslik": "CBRE-Empirica: 508,000 vacant homes in Germany, vacancy rate 2.1 percent",
+            "ozet": "According to the Vacancy Index 2026 by CBRE and Empirica, which looks at the end of 2025, Germany has about 508,000 vacant homes that could be brought to the market immediately or in the medium term, a vacancy rate of 2.1 percent. According to Haufe, vacant homes fell by 45,000 in 2024, the largest drop in the index's 24-year history; the decline in the last year narrowed to 14,000. Frankfurt (Oder), Schwerin and Chemnitz have cut their vacancy rates by 2.4 to 3.2 percentage points since 2020 and count as recovering markets; in Suhl, Bremerhaven and Jena the rate rose."
+          },
+          "de": {
+            "baslik": "CBRE-Empirica: 508.000 leerstehende Wohnungen in Deutschland, Quote bei 2,1 Prozent",
+            "ozet": "Laut dem Leerstandsindex 2026 von CBRE und Empirica, der das Ende des Jahres 2025 betrachtet, gibt es in Deutschland rund 508.000 Wohnungen, die kurz- oder mittelfristig auf den Markt gebracht werden könnten. Die Leerstandsquote liegt bei 2,1 Prozent. Laut Haufe war der Leerstand 2024 um 45.000 Wohnungen gesunken, dem größten Rückgang in der 24-jährigen Geschichte des Index; im vergangenen Jahr fiel der Rückgang auf 14.000 Wohnungen. Frankfurt (Oder), Schwerin und Chemnitz haben seit 2020 ihre Leerstandsquote um 2,4 bis 3,2 Prozentpunkte gesenkt und gelten als Märkte in Erholung; in Suhl, Bremerhaven und Jena stieg die Quote."
+          },
+          "tarih": "2026-12-11"
+        },
+        {
+          "alan": "emlak",
+          "baslik": "BGH: İşyeri kirasında bakım giderleri üst sınır olmadan yansıtılabilir",
+          "ozet": "Federal Yüksek Mahkeme (BGH), bir alışveriş merkezindeki dükkân kiracısının davasında bakım (Wartung) giderlerinin üst sınır konmadan kiracıya yansıtılabileceğine hükmetti. Haufe'ye göre kira sözleşmesindeki madde bakım giderlerini onarım ve yenileme giderlerinden dil ve içerik olarak ayırdığı için şeffaflık ilkesine aykırı bulunmadı. Mahkeme, iki gider türünü ayırmadan sınırsız yansıtan 'kombi maddelerin' 2012 ve 2014 kararlarındaki gibi tümüyle geçersiz kalmaya devam ettiğini vurguladı.",
+          "kaynak": "Haufe Immobilien · 9 Aralık 2026",
+          "url": "https://www.haufe.de/immobilien/verwaltung/bgh-wartungskosten-ohne-kostendeckel-umlegbar_258_705242.html",
+          "not": "Satışa aracılık ettiğin ticari mülkte mevcut kira sözleşmesinin gider maddesinin ayrık yazılıp yazılmadığına bak.",
+          "ig": "BGH: İşyeri kirasında bakım giderleri, onarımdan ayrı yazılmışsa üst sınır olmadan kiracıya yansıtılabilir.",
+          "igNot": "Ticari mülkte kira gider maddesini kontrol et.",
+          "gorselAra": "Bundesgerichtshof Karlsruhe",
+          "foto": "bolum-arsiv",
+          "gorsel": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/960px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "yazar": "Gerd Eichmann",
+            "lisans": "CC BY-SA 4.0",
+            "sayfa": "https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg"
+          },
+          "en": {
+            "baslik": "Federal Court of Justice: maintenance costs can be passed on to commercial tenants without a cap",
+            "ozet": "The Federal Court of Justice (BGH) ruled in a case brought by a shop tenant in a shopping centre that maintenance costs (Wartung) may be passed on to the tenant without an upper limit. According to Haufe, the clause did not violate the transparency principle, because it separates maintenance costs from repair and renovation costs in both wording and content. The court stressed that 'combination clauses' which pass on both types of cost without separating them remain entirely void, as in its 2012 and 2014 decisions."
+          },
+          "de": {
+            "baslik": "BGH: Wartungskosten im Gewerbemietvertrag dürfen ohne Obergrenze umgelegt werden",
+            "ozet": "Der Bundesgerichtshof (BGH) hat in einem Verfahren eines Ladenmieters in einem Einkaufszentrum entschieden, dass Wartungskosten ohne Obergrenze an den Mieter weitergegeben werden dürfen. Laut Haufe verstieß die Klausel nicht gegen das Transparenzgebot, weil sie Wartungskosten sprachlich und inhaltlich von Reparatur- und Erneuerungskosten trennt. Das Gericht betonte, dass sogenannte Kombiklauseln, die beide Kostenarten ungetrennt und unbegrenzt überwälzen, wie schon in den Urteilen von 2012 und 2014 unwirksam bleiben."
+          },
+          "tarih": "2026-12-11"
+        },
+        {
+          "alan": "otomotiv",
           "baslik": "BMW iX Almanya'da artık yapılandırılamıyor",
           "ozet": "electrive'ın 7 Aralık 2026'da InsideEVs'e dayandırdığı habere göre BMW'nin elektrikli SUV'u iX, BMW'nin Alman sitesinde artık yapılandırılamıyor; site yalnızca stoktaki yeni ve ikinci el araçlara yönlendiriyor. Model 2025 başında güç ve menzil artışıyla makyaj almıştı ama 400 voltluk mimaride kalmıştı. Neue Klasse tabanlı 800 voltluk iX3 ve yeni iX5, iX'i model gamında geride bıraktı. BMW üretimin bittiğini resmî olarak doğrulamadı.",
           "kaynak": "electrive · 7 Aralık 2026",
@@ -752,6 +879,14 @@
           "baslik": "BMW i4 Dauertest-Fazit: Viele Talente falsch kombiniert!",
           "id": "Nmw5DRb7RL0",
           "neden": "Başlığa göre BMW i4'ün uzun dönem testinin sonuç değerlendirmesi."
+        },
+        {
+          "alan": "otomotiv",
+          "tarih": "2026-12-11",
+          "kanal": "ADAC",
+          "baslik": "9 Heckboxen im ADAC Test 2026: Nur drei sind gut I ADAC",
+          "id": "LoGzA2slANU",
+          "neden": "ADAC'ın 9 arka taşıma kutusunu test ettiği ve yalnız üçünü iyi bulduğu karşılaştırma; aksesuar soran galeri müşterileri için faydalı."
         }
       ]
     },
