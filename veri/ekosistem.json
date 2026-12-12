@@ -1,41 +1,41 @@
 {
- "guncelleme": "2026-12-11",
+ "guncelleme": "2026-12-12",
  "yeni": [
   {
    "ad": "danielwh2/sprite-stacking",
    "link": "https://github.com/danielwh2/sprite-stacking",
-   "yildiz": 2220,
+   "yildiz": 2291,
    "not": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi."
   },
   {
    "ad": "sybil-solutions/skill-distill",
    "link": "https://github.com/sybil-solutions/skill-distill",
-   "yildiz": 1430,
+   "yildiz": 1445,
    "not": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task"
   },
   {
    "ad": "scrolltide/ai-studio-skill",
    "link": "https://github.com/scrolltide/ai-studio-skill",
-   "yildiz": 1201,
+   "yildiz": 1273,
    "not": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of "
   },
   {
    "ad": "fahniazz/claude-shorts-skills",
    "link": "https://github.com/fahniazz/claude-shorts-skills",
-   "yildiz": 652,
+   "yildiz": 664,
    "not": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen capti"
   },
   {
    "ad": "sidharthrajaram/walle",
    "link": "https://github.com/sidharthrajaram/walle",
-   "yildiz": 591,
+   "yildiz": 598,
    "not": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension."
   },
   {
-   "ad": "op7418/guizang-game-skill",
-   "link": "https://github.com/op7418/guizang-game-skill",
-   "yildiz": 578,
-   "not": "歸藏 Game Skill：让 AI 从零做出能在浏览器里玩的 3D 动作游戏，附可玩演示《雾锁山门》。Agent skill for Claude Code / Codex that builds a playable browser 3D action game with A"
+   "ad": "itsthecsguy/ratchet",
+   "link": "https://github.com/itsthecsguy/ratchet",
+   "yildiz": 521,
+   "not": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses."
   }
  ]
 }
