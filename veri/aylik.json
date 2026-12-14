@@ -5,6 +5,110 @@
    "ogeler": [
     {
      "alan": "otomotiv",
+     "baslik": "ABD laboratuvarı ve BorgWarner'dan fırçasız, mıknatıssız motor",
+     "ozet": "Oak Ridge Ulusal Laboratuvarı ile tedarikçi BorgWarner, mıknatıs kullanmayan ve fırça yerine döner transformatörle rotora güç aktaran bir elektrik motoru geliştirdi. Aktarım verimi yüzde 92–95, motor benzer bir harici uyartımlı motordan yaklaşık yüzde 15 küçük ve dokuz patent başvurusu var. BMW ve Renault harici uyartımlı motorları zaten kullanıyor; yenilik fırça ve bileziklerin kalkması. Seri üretim tarihi ya da ilk müşteri açıklanmadı.",
+     "kaynak": "electrive · 12 Aralık 2026",
+     "url": "https://www.electrive.net/2026/12/12/ornl-borgwarner-magnetfreien-motor/",
+     "ig": "Oak Ridge ve BorgWarner nadir toprak mıknatısı kullanmayan, fırçasız bir elektrikli araç motoru geliştirdi; üretim tarihi yok.",
+     "foto": "bolum-araclar",
+     "gorselAra": "electric motor cutaway",
+     "gorsel": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Audi_electric_motor_control%2C_Paris_Motor_Show_2018%2C_Paris_%281Y7A1113%29.jpg/960px-Audi_electric_motor_control%2C_Paris_Motor_Show_2018%2C_Paris_%281Y7A1113%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "yazar": "Matti Blume",
+      "lisans": "CC BY-SA 4.0",
+      "sayfa": "https://commons.wikimedia.org/wiki/File:Audi_electric_motor_control,_Paris_Motor_Show_2018,_Paris_(1Y7A1113).jpg"
+     },
+     "en": {
+      "baslik": "US lab and BorgWarner unveil brushless, magnet-free motor",
+      "ozet": "Oak Ridge National Laboratory and supplier BorgWarner have developed an electric motor that uses no magnets and transfers power to the rotor with a rotating transformer instead of brushes. Transfer efficiency is 92–95 percent, the motor is about 15 percent smaller than a comparable externally excited motor, and nine patent applications have been filed. BMW and Renault already use externally excited motors; the innovation is the removal of brushes and slip rings. No series production date or first customer has been announced."
+     },
+     "de": {
+      "baslik": "US-Labor und BorgWarner stellen bürstenlosen Motor ohne Magnete vor",
+      "ozet": "Das Oak Ridge National Laboratory und der Zulieferer BorgWarner haben einen Elektromotor entwickelt, der ohne Magnete auskommt und die Energie über einen rotierenden Transformator statt über Bürsten auf den Rotor überträgt. Der Wirkungsgrad der Übertragung liegt bei 92 bis 95 Prozent. Der Motor ist rund 15 Prozent kleiner als ein vergleichbarer fremderregter Motor; es wurden neun Patentanmeldungen eingereicht. BMW und Renault setzen bereits fremderregte Motoren ein; die Neuerung besteht im Wegfall von Bürsten und Schleifringen. Ein Termin für die Serienfertigung oder ein erster Kunde wurde nicht genannt."
+     },
+     "tarih": "2026-12-14"
+    },
+    {
+     "alan": "otomotiv",
+     "baslik": "ADAC: kamuya açık şarjda fiyat farkı büyük",
+     "ozet": "ADAC'ın 11 Aralık'ta güncellenen şarj sayfasına göre ADAC e-Charge aylık ücret olmadan Aral pulse noktalarında kilovatsaat başına 55 sent, diğer işletmecilerde 75 sent. Lichtblick'in 17 sağlayıcıyı kapsayan analizinde ortalama fiyat normal şarjda 52, hızlı şarjda 61 sent. Sürücünün hangi kart ya da uygulamayla şarj ettiği faturayı belirgin biçimde değiştiriyor.",
+     "kaynak": "ADAC · 11 Aralık 2026",
+     "url": "https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/elektroauto-ladesaeulen-strompreise/",
+     "ig": "ADAC e-Charge Aral pulse'ta kWh başına 55, diğerlerinde 75 sent. Kart seçimi şarj faturasını belirgin değiştiriyor.",
+     "foto": "arac-uiux",
+     "gorselAra": "electric vehicle charging station Germany",
+     "gorsel": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/960px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "yazar": "Alexander Migl",
+      "lisans": "CC BY-SA 4.0",
+      "sayfa": "https://commons.wikimedia.org/wiki/File:Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"
+     },
+     "en": {
+      "baslik": "ADAC: large price gaps at public EV charging stations",
+      "ozet": "According to the ADAC charging page, updated on 11 December, ADAC e-Charge costs 55 cents per kilowatt hour at Aral pulse stations without a monthly fee, while other operators charge 75 cents. In Lichtblick's analysis covering 17 providers, the average price is 52 cents for normal charging and 61 cents for fast charging. Which card or app the driver uses for charging significantly changes the bill."
+     },
+     "de": {
+      "baslik": "ADAC: große Preisunterschiede beim öffentlichen Laden",
+      "ozet": "Laut der am 11. Dezember aktualisierten Ladeseite des ADAC kostet ADAC e-Charge an den Aral-pulse-Ladepunkten ohne monatliche Gebühr 55 Cent pro Kilowattstunde, bei anderen Betreibern 75 Cent. In der Analyse von Lichtblick, die 17 Anbieter umfasst, liegt der Durchschnittspreis beim normalen Laden bei 52 Cent, beim Schnellladen bei 61 Cent. Welche Karte oder App man zum Laden nutzt, verändert die Rechnung deutlich."
+     },
+     "tarih": "2026-12-14"
+    },
+    {
+     "alan": "emlak",
+     "baslik": "Kira hukuku reformu hâlâ komisyonda: eski kurallar geçerli",
+     "ozet": "Federal hükümetin kira hukuku reformu tasarısı temmuzdaki ilk görüşmeden beri Federal Meclis Hukuk Komisyonu'nda bekliyor ve oylama tarihi belli değil. Tasarı endeksli kira, mobilyalı kiralama ve fesih kurallarını değiştirmeyi öngörüyor. Yasa yayımlanana kadar mevcut kira hukuku, devam eden endeksli sözleşmeler dahil geçerli. Kiraya verenler ve emlakçılar ilanlarını henüz yeni kurala göre hazırlamak zorunda değil.",
+     "kaynak": "Haufe Immobilien · Aralık 2026",
+     "url": "https://www.haufe.de/immobilien/wirtschaft-politik/mietrechtsreform-2026_84342_684280.html",
+     "not": "Bizde: kiralık ilanda endeksli ya da mobilyalı kira varsa mevcut hukuka göre yaz ve reformu izle.",
+     "ig": "Kira hukuku reformu Federal Meclis komisyonunda bekliyor, oylama tarihi yok. Mevcut kurallar geçerli.",
+     "igNot": "Endeksli ya da mobilyalı kira ilanında reformu izle.",
+     "foto": "bolum-eticaret",
+     "gorselAra": "German Bundestag building",
+     "gorsel": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/960px-Reichstagsgeb%C3%A4ude_von_Westen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "yazar": "Jörg Braukmann",
+      "lisans": "CC BY-SA 4.0",
+      "sayfa": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg"
+     },
+     "en": {
+      "baslik": "Tenancy law reform still in committee: old rules remain in force",
+      "ozet": "The federal government's tenancy law reform bill has been waiting in the Bundestag Legal Affairs Committee since its first reading in July, and no vote date has been set. The bill would change rules on indexed rents, furnished letting and termination. Until the law is published, existing tenancy law applies, including ongoing indexed contracts. Landlords and estate agents do not yet have to prepare their listings under the new rule."
+     },
+     "de": {
+      "baslik": "Mietrechtsreform noch im Ausschuss: Es gelten weiterhin die alten Regeln",
+      "ozet": "Der Gesetzentwurf der Bundesregierung zur Reform des Mietrechts wartet seit der ersten Lesung im Juli im Rechtsausschuss des Bundestags, ein Abstimmungstermin steht nicht fest. Der Entwurf sieht Änderungen bei der Indexmiete, beim möblierten Vermieten und bei den Kündigungsregeln vor. Bis zur Verkündung des Gesetzes gilt das bisherige Mietrecht, einschließlich laufender Indexmietverträge. Vermieter und Makler müssen ihre Inserate noch nicht nach der neuen Regel gestalten."
+     },
+     "tarih": "2026-12-14"
+    },
+    {
+     "alan": "emlak",
+     "baslik": "İmar Yasası reformu 18 Aralık'ta Federal Konsey'de",
+     "ozet": "Alman Kiracılar Birliği'ne göre Federal Meclis'in kabul ettiği İmar Yasası (BauGB) değişikliği 18 Aralık'ta Federal Konsey'de ele alınacak. Yürürlük Ocak 2027 için öngörülüyor. Değişiklik planlamada konut yapımını öne alıyor. Federal Konsey aşaması tamamlanmadan yasa yürürlüğe girmiş sayılmaz.",
+     "kaynak": "Deutscher Mieterbund · Aralık 2026",
+     "url": "https://mieterbund.de/aktuelles/meldungen/bundestag-verabschiedet-reform-des-baugesetzbuchs/",
+     "not": "Bizde: arsa ya da yapı potansiyeli olan ilanda 2027 imar kurallarını satış öncesi kontrol et.",
+     "ig": "İmar Yasası değişikliği 18 Aralık'ta Federal Konsey'de; yürürlük Ocak 2027 için öngörülüyor.",
+     "igNot": "Arsa ilanlarında 2027 imar kurallarını kontrol et.",
+     "foto": "ajanlar",
+     "gorselAra": "residential construction crane Germany",
+     "gorsel": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Berlin_-_construction_of_residential_and_commercial_buildings_at_Humboldthafen%2C_Hilda-Geiringer-Weg.jpg/960px-Berlin_-_construction_of_residential_and_commercial_buildings_at_Humboldthafen%2C_Hilda-Geiringer-Weg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "yazar": "Spielvogel , the copyright holder of this work, hereby publishes it un",
+      "lisans": "CC BY-SA 3.0",
+      "sayfa": "https://commons.wikimedia.org/wiki/File:Berlin_-_construction_of_residential_and_commercial_buildings_at_Humboldthafen,_Hilda-Geiringer-Weg.jpg"
+     },
+     "en": {
+      "baslik": "Building Code reform goes to the Bundesrat on 18 December",
+      "ozet": "According to the German Tenants' Association, the amendment to the Building Code (BauGB), passed by the Bundestag, will be considered by the Bundesrat on 18 December. Entry into force is planned for January 2027. The amendment gives priority to housing construction in planning. Until the Bundesrat stage is complete, the law cannot be considered in force."
+     },
+     "de": {
+      "baslik": "Reform des Baugesetzbuchs kommt am 18. Dezember in den Bundesrat",
+      "ozet": "Laut dem Deutschen Mieterbund wird die vom Bundestag beschlossene Änderung des Baugesetzbuchs (BauGB) am 18. Dezember im Bundesrat behandelt. Das Inkrafttreten ist für Januar 2027 vorgesehen. Die Änderung räumt dem Wohnungsbau in der Planung Vorrang ein. Solange das Bundesratsverfahren nicht abgeschlossen ist, gilt das Gesetz nicht als in Kraft getreten."
+     },
+     "tarih": "2026-12-14"
+    },
+    {
+     "alan": "otomotiv",
      "baslik": "Çin'de son 12 ayda tam elektrikliler içten yanmalıları geçti",
      "ozet": "Ember verilerine göre Kasım 2026'ya kadarki 12 ayda Çin'de yeni tescillerin yüzde 41'i tam elektrikli, yüzde 40'ı benzinli, dizel ve klasik hibrit oldu. Kasımda 899 bin tam elektrikli satılırken şarj edilemeyen araç satışı 471 binde kaldı. Toplam otomobil satışı ilk 11 ayda yüzde 22 düşerken elektrikli satışı yalnız yüzde 2,7 geriledi. Bu tablo Çinli üreticilerin Avrupa'ya elektrikli ihracat baskısını güçlü tutuyor.",
      "kaynak": "Electrek · 11 Aralık 2026",
@@ -1080,6 +1184,22 @@
     }
    ],
    "videolar": [
+    {
+     "alan": "emlak",
+     "tarih": "2026-12-14",
+     "kanal": "immocation",
+     "baslik": "60 Jahre Immobilienmarkt in unter 20 Minuten",
+     "id": "L8cyMF21HE8",
+     "neden": "Alman konut piyasasının 60 yıllık özeti; kanal kendi kursunu da satıyor."
+    },
+    {
+     "alan": "otomotiv",
+     "tarih": "2026-12-14",
+     "kanal": "auto motor und sport",
+     "baslik": "Ferrari Luce ausverkauft! Wer kauft das umstrittenste E-Auto überhaupt?",
+     "id": "s6Cc3VCp9oE",
+     "neden": "Ferrari'nin tartışmalı elektrikli modeline talebi konu alıyor."
+    },
     {
      "alan": "otomotiv",
      "tarih": "2026-12-13",
