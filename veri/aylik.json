@@ -5,6 +5,26 @@
    "ogeler": [
     {
      "alan": "otomotiv",
+     "baslik": "Tesla Assisted Driving AB genelinde onaya yaklaştı: üye ülkeler nitelikli çoğunlukla oy verdi",
+     "ozet": "Üye ülkeler, Motorlu Taşıtlar Teknik Komitesi'nde (TCMV) Tesla Assisted Driving'in (TAD) AB genelinde onayı için nitelikli çoğunlukla, yani 27 ülkeden en az 15'i ve AB nüfusunun yüzde 65'i ile oy verdi. Hollanda RDW kurumu Nisan 2026'da 2018/858 sayılı tüzüğün 39. maddesi uyarınca geçici onay vermişti. Hız toleransı yüzde 10 ile sınırlı ve yalnızca HW4 donanımlı araçlar kapsanıyor. Almanya'daki Tesla sahiplerini ve ikinci el Tesla alıcılarını ilgilendiriyor.",
+     "kaynak": "electrive · 15 Aralık 2026",
+     "url": "https://www.electrive.net/2026/12/15/tesla-assisted-driving-eu-zulassung",
+     "not": "Bizde: ikinci el Tesla ilanında HW4 donanımı artık satış argümanı olabilir.",
+     "ig": "Tesla Assisted Driving için AB üye ülkeleri nitelikli çoğunlukla oy verdi. Hız toleransı yüzde 10, yalnızca HW4.",
+     "igNot": "HW4 ilanda satış argümanı olabilir.",
+     "foto": "mobil",
+     "en": {
+      "baslik": "Tesla Assisted Driving nears EU-wide approval: member states vote by qualified majority",
+      "ozet": "Member states voted by qualified majority in the Technical Committee on Motor Vehicles (TCMV) on EU-wide approval of Tesla Assisted Driving (TAD), meaning at least 15 of 27 countries representing 65 percent of the EU population. The Dutch authority RDW had granted a provisional approval under Article 39 of Regulation 2018/858 in April 2026. The speed tolerance is limited to 10 percent, and only vehicles with HW4 hardware are covered. It affects Tesla owners in Germany and buyers of used Teslas."
+     },
+     "de": {
+      "baslik": "Tesla Assisted Driving vor EU-weiter Zulassung: Mitgliedstaaten stimmen mit qualifizierter Mehrheit",
+      "ozet": "Die Mitgliedstaaten haben im Technischen Ausschuss Kraftfahrzeuge (TCMV) mit qualifizierter Mehrheit für die EU-weite Zulassung von Tesla Assisted Driving (TAD) gestimmt, also mit mindestens 15 der 27 Staaten, die zusammen 65 Prozent der EU-Bevölkerung repräsentieren. Die niederländische Behörde RDW hatte im April 2026 nach Artikel 39 der Verordnung 2018/858 eine vorläufige Genehmigung erteilt. Die Geschwindigkeitstoleranz ist auf 10 Prozent begrenzt, und nur Fahrzeuge mit HW4-Hardware sind erfasst. Betroffen sind Tesla-Besitzer in Deutschland sowie Käufer gebrauchter Tesla-Fahrzeuge."
+     },
+     "tarih": "2026-12-16"
+    },
+    {
+     "alan": "otomotiv",
      "baslik": "ABD laboratuvarı ve BorgWarner'dan fırçasız, mıknatıssız motor",
      "ozet": "Oak Ridge Ulusal Laboratuvarı ile tedarikçi BorgWarner, mıknatıs kullanmayan ve fırça yerine döner transformatörle rotora güç aktaran bir elektrik motoru geliştirdi. Aktarım verimi yüzde 92–95, motor benzer bir harici uyartımlı motordan yaklaşık yüzde 15 küçük ve dokuz patent başvurusu var. BMW ve Renault harici uyartımlı motorları zaten kullanıyor; yenilik fırça ve bileziklerin kalkması. Seri üretim tarihi ya da ilk müşteri açıklanmadı.",
      "kaynak": "electrive · 12 Aralık 2026",
@@ -1184,6 +1204,22 @@
     }
    ],
    "videolar": [
+    {
+     "alan": "emlak",
+     "tarih": "2026-12-16",
+     "kanal": "immocation",
+     "baslik": "Jahresrückblick 2026: Zinsen, Käufermarkt, Steuern sparen, uvm. (Spaziergang 34)",
+     "id": "K3c43vwinEo",
+     "neden": "Faiz, alıcı pazarı ve vergi konularında 2026 emlak yıl değerlendirmesi; kanal kendi kursunu da satıyor."
+    },
+    {
+     "alan": "otomotiv",
+     "tarih": "2026-12-16",
+     "kanal": "auto motor und sport",
+     "baslik": "Über 150 Testwagen – 7 Sieger: Die besten Autos 2026",
+     "id": "L8i1exSWC4o",
+     "neden": "150'den fazla test aracından yedi kategori birincisini özetleyen yıl sonu karşılaştırması (başlıktan çıkan kadarıyla)."
+    },
     {
      "alan": "emlak",
      "tarih": "2026-12-14",

@@ -1,41 +1,41 @@
 {
- "guncelleme": "2026-12-15",
+ "guncelleme": "2026-12-16",
  "yeni": [
   {
    "ad": "danielwh2/sprite-stacking",
    "link": "https://github.com/danielwh2/sprite-stacking",
-   "yildiz": 2418,
+   "yildiz": 2487,
    "not": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi."
+  },
+  {
+   "ad": "doorlessai/explainer-video",
+   "link": "https://github.com/doorlessai/explainer-video",
+   "yildiz": 2001,
+   "not": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canv"
   },
   {
    "ad": "sybil-solutions/skill-distill",
    "link": "https://github.com/sybil-solutions/skill-distill",
-   "yildiz": 1492,
+   "yildiz": 1504,
    "not": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task"
   },
   {
    "ad": "scrolltide/ai-studio-skill",
    "link": "https://github.com/scrolltide/ai-studio-skill",
-   "yildiz": 1373,
+   "yildiz": 1424,
    "not": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of "
   },
   {
    "ad": "mikutyan4/P-Accept",
    "link": "https://github.com/mikutyan4/P-Accept",
-   "yildiz": 1112,
+   "yildiz": 1195,
    "not": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture v"
   },
   {
-   "ad": "doorlessai/explainer-video",
-   "link": "https://github.com/doorlessai/explainer-video",
-   "yildiz": 926,
-   "not": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canv"
-  },
-  {
-   "ad": "Jaksenc/icon-design",
-   "link": "https://github.com/Jaksenc/icon-design",
-   "yildiz": 838,
-   "not": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch."
+   "ad": "zhenbai123/GPT-code-video-skills",
+   "link": "https://github.com/zhenbai123/GPT-code-video-skills",
+   "yildiz": 966,
+   "not": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本"
   }
  ]
 }
